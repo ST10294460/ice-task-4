@@ -1,0 +1,14 @@
+C:\Users\lab_services_student\source\repos\EmployeeProgram\EmployeeProgram\bin\Debug\net10.0\EmployeeProgram.exe
+C:\Users\lab_services_student\source\repos\EmployeeProgram\EmployeeProgram\bin\Debug\net10.0\EmployeeProgram.deps.json
+C:\Users\lab_services_student\source\repos\EmployeeProgram\EmployeeProgram\bin\Debug\net10.0\EmployeeProgram.runtimeconfig.json
+C:\Users\lab_services_student\source\repos\EmployeeProgram\EmployeeProgram\bin\Debug\net10.0\EmployeeProgram.dll
+C:\Users\lab_services_student\source\repos\EmployeeProgram\EmployeeProgram\bin\Debug\net10.0\EmployeeProgram.pdb
+C:\Users\lab_services_student\source\repos\EmployeeProgram\EmployeeProgram\obj\Debug\net10.0\EmployeeProgram.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lab_services_student\source\repos\EmployeeProgram\EmployeeProgram\obj\Debug\net10.0\EmployeeProgram.AssemblyInfoInputs.cache
+C:\Users\lab_services_student\source\repos\EmployeeProgram\EmployeeProgram\obj\Debug\net10.0\EmployeeProgram.AssemblyInfo.cs
+C:\Users\lab_services_student\source\repos\EmployeeProgram\EmployeeProgram\obj\Debug\net10.0\EmployeeProgram.csproj.CoreCompileInputs.cache
+C:\Users\lab_services_student\source\repos\EmployeeProgram\EmployeeProgram\obj\Debug\net10.0\EmployeeProgram.dll
+C:\Users\lab_services_student\source\repos\EmployeeProgram\EmployeeProgram\obj\Debug\net10.0\refint\EmployeeProgram.dll
+C:\Users\lab_services_student\source\repos\EmployeeProgram\EmployeeProgram\obj\Debug\net10.0\EmployeeProgram.pdb
+C:\Users\lab_services_student\source\repos\EmployeeProgram\EmployeeProgram\obj\Debug\net10.0\EmployeeProgram.genruntimeconfig.cache
+C:\Users\lab_services_student\source\repos\EmployeeProgram\EmployeeProgram\obj\Debug\net10.0\ref\EmployeeProgram.dll
